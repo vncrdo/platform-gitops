@@ -33,7 +33,7 @@ spec:
             path: /
             port: http
           initialDelaySeconds: 5
-          periodSeconds: 15
+          periodSeconds: 10
         readinessProbe:
           httpGet:
             path: /
